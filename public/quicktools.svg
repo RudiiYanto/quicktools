@@ -1,0 +1,32 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="qtGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#228A7C" />
+      <stop offset="100%" stop-color="#89FCE8" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="256" height="256" rx="64" fill="#0A0F1E" />
+  
+  <text 
+    x="50%" 
+    y="52%" 
+    text-anchor="middle" 
+    dominant-baseline="middle" 
+    font-family="system-ui, -apple-system, sans-serif" 
+    font-size="120" 
+    font-weight="900" 
+    font-style="italic" 
+    fill="url(#qtGradient)" 
+    letter-spacing="-6"
+    filter="url(#glow)">
+    QT
+  </text>
+</svg>

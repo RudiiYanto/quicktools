@@ -1,0 +1,41 @@
+[0m[0m
+[0m[4md:\Usaha\src\pages\PingMonitor.tsx[24m[0m
+[0m    [2m3:77[22m  [31merror[39m    'XCircle' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m   [2m35:10[22m  [31merror[39m    'sequence' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m   [2m59:7[22m   [31merror[39m    Error: Cannot access variable before it is declared[0m
+[0m[0m
+[0m`pingLoop` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.[0m
+[0m[0m
+[0md:\Usaha\src\pages\PingMonitor.tsx:59:7[0m
+[0m  57 |     runStateRef.current = isRunning;[0m
+[0m  58 |     if (isRunning) {[0m
+[0m> 59 |       pingLoop();[0m
+[0m     |       ^^^^^^^^ `pingLoop` accessed before it is declared[0m
+[0m  60 |     }[0m
+[0m  61 |   }, [isRunning]);[0m
+[0m  62 |[0m
+[0m[0m
+[0md:\Usaha\src\pages\PingMonitor.tsx:63:3[0m
+[0m   61 |   }, [isRunning]);[0m
+[0m   62 |[0m
+[0m>  63 |   const pingLoop = async () => {[0m
+[0m      |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m>  64 |     if (isPingingRef.current || !runStateRef.current) return;[0m
+[0m      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m>  65 |     [0m
+[0m      …[0m
+[0m      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 121 |     }[0m
+[0m      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 122 |   };[0m
+[0m      | ^^^^^ `pingLoop` is declared here[0m
+[0m  123 |[0m
+[0m  124 |   const handleToggle = () => {[0m
+[0m  125 |     if (!isRunning) {  [2mreact-hooks/immutability[22m[0m
+[0m   [2m61:6[22m   [33mwarning[39m  React Hook useEffect has a missing dependency: 'pingLoop'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 [2mreact-hooks/exhaustive-deps[22m[0m
+[0m   [2m94:16[22m  [31merror[39m    'e' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m176:11[22m  [31merror[39m    'width' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m177:11[22m  [31merror[39m    'height' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m[0m
+[0m[31m[1m✖ 7 problems (6 errors, 1 warning)[22m[39m[0m
+[0m[31m[1m[22m[39m[0m
